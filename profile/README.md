@@ -1,6 +1,8 @@
 # JobsPipe
 
-**Every job posting, one API.** [JobsPipe](https://jobspipe.dev) is a unified jobs and technographics API: normalized, deduplicated job postings from 30+ ATS feeds and job boards (Workday, Greenhouse, Lever, Ashby, LinkedIn and more) in a single JSON schema, plus a tech-stack scanner for any company domain.
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
+**Every job posting, one API.** [JobsPipe](https://jobspipe.dev) is a unified jobs and technographics API: normalized, deduplicated job postings from 60+ ATS feeds and job boards (Workday, Greenhouse, Lever, Ashby, LinkedIn and more) in a single JSON schema, plus a tech-stack scanner for any company domain.
 
 ## Developer resources
 
